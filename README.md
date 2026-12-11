@@ -30,7 +30,7 @@ Appician Store is a collection of applications and digital products designed and
   <tr>
     <td width="50%" valign="top">
       <a href="https://example.com/javascript-myanmar">
-        <img src="https://placehold.co/640x360/102A20/F4FFF7?text=JavaScript+Myanmar" alt="JavaScript Myanmar preview" width="100%" />
+        <img src="[https://placehold.co/640x360/102A20/F4FFF7?text=JavaScript+Myanmar](https://github.com/appician/appician?branch=main&filepath=mobile-apps%2Fjsm%2FJavaScript%20Myanmar%20App%20Promotion.png)" alt="JavaScript Myanmar preview" width="100%" />
       </a>
       <h3>🟨 JavaScript Myanmar</h3>
       <p>Learn JavaScript fundamentals in Burmese through structured lessons, practical examples, quizzes, and progress tracking.</p>
