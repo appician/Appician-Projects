@@ -39,7 +39,7 @@ Appician Store is a collection of applications and digital products designed and
         <img src="https://img.shields.io/badge/Category-Education-315B83?style=flat-square" alt="Education" />
         <img src="https://img.shields.io/badge/Status-Sample-9A7430?style=flat-square" alt="Sample project" />
       </p>
-      <p><strong>Links:</strong> <a href="https://example.com/javascript-myanmar">Preview</a> · <a href="https://example.com/download/javascript-myanmar.apk">Download APK</a> · <a href="https://github.com/your-username/javascript-myanmar">Source code</a></p>
+      <p><strong>Links:</strong> <a href="https://example.com/javascript-myanmar">Preview</a> · <a href="[https://example.com/download/javascript-myanmar.apk](https://github.com/appician/appician/raw/refs/heads/main/mobile-apps/jsm/JavaScript-Myanmar-1.3.0-arm64-v8a.apk)">Download APK</a> · <a href="https://github.com/your-username/javascript-myanmar">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://example.com/mlbb-guide">
